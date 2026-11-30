@@ -1,4 +1,4 @@
-# Raport z ostatniego uruchomienia: 2026-11-30 18:59
+# Raport z ostatniego uruchomienia: 2026-11-30 19:11
 
 Pobrano ze Shopify: **10 produktów, 520 wariantów**. Shopify Master Feed: **13000 wierszy** (25 rynków), z czego w feedach: **5600**.
 
@@ -31,9 +31,6 @@ Pobrano ze Shopify: **10 produktów, 520 wariantów**. Shopify Master Feed: **13
 | google | GB_EN_GBP | GB_EN_GBP | 224 | 224 | ✅ zapisano |
 | google | US_EN_USD | US_EN_USD | 224 | 224 | ✅ zapisano |
 | google | CA_EN_CAD | CA_EN_CAD | 224 | 224 | ✅ zapisano |
-| google | PL_PLN | PL_PL_PLN | – | – | wyłączony (enabled = NO) – plik nie jest tworzony |
-| google | DE_EUR | DE_DE_EUR | – | – | wyłączony (enabled = NO) – plik nie jest tworzony |
-| google | EN_USD | US_EN_USD | – | – | wyłączony (enabled = NO) – plik nie jest tworzony |
 | google | PL_TEST | PL_PL_PLN | – | – | wyłączony (enabled = NO) – plik nie jest tworzony |
 | google | FR_FR_EUR | FR_FR_EUR | – | – | wyłączony (enabled = NO) – plik nie jest tworzony |
 
