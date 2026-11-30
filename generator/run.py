@@ -21,6 +21,8 @@ import datetime
 import json
 import os
 import sys
+import urllib.error
+import urllib.request
 
 sys.path.insert(0, os.path.dirname(__file__))
 import master_feed  # noqa: E402
@@ -167,6 +169,50 @@ def shipping_section(ship, rows, S, platform_list, warnings):
     return lines
 
 
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, *args, **kwargs):
+        return None
+
+
+def checkout_check(rows, S, platform_list, warnings, offline):
+    """Sprawdza po jednym linku do koszyka dla każdej wersji językowej (HEAD, bez przechodzenia dalej)."""
+    lines = ["", "## Linki do koszyka (przycisk „Kup” w Google)", "",
+             "Każda oferta ma link `checkout_link_template`, który dodaje wariant do koszyka. Sprawdzany jest jeden "
+             "przykładowy link dla każdej wersji językowej. W GMC (Informacje o firmie → Płatność) pole wzoru "
+             "na poziomie konta musi być puste – Google pozwala tylko na jedną metodę.", "",
+             "| Wersja językowa | Przykładowy link | Wynik |", "|---|---|---|"]
+    used = {f.get("market", "").strip() for p in platform_list for f in p["feeds"] if yes(f.get("enabled"))}
+    samples = {}
+    for r in rows:
+        if r["market"] in used and r["in_feeds"] == "YES" and r.get("checkout_url"):
+            path = (S["markets"][r["market"]].get("language_path") or "").strip() or "/"
+            samples.setdefault(path, r["checkout_url"])
+    opener = urllib.request.build_opener(_NoRedirect)
+    for path, url in sorted(samples.items()):
+        if offline:
+            result = "nie sprawdzano (test bez Shopify)"
+        else:
+            try:
+                req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "kunsst-feed-check"})
+                code = opener.open(req, timeout=20).status
+            except urllib.error.HTTPError as e:
+                code = e.code
+            except Exception as e:  # brak sieci – nie traktujemy jako błędu linku
+                code = None
+                result = f"nie sprawdzono ({type(e).__name__})"
+            if code is not None:
+                if code < 400:
+                    result = f"✅ działa ({code})"
+                else:
+                    result = f"⚠️ błąd {code}"
+                    warnings.append(f"Link do koszyka dla wersji {path} zwraca błąd {code} ({url}) – "
+                                    "przycisk „Kup” w Google może nie działać.")
+        lines.append(f"| {path} | {url} | {result} |")
+    if not samples:
+        lines.append("| – | – | brak ofert |")
+    return lines
+
+
 def write_master(rows):
     os.makedirs(os.path.dirname(MASTER), exist_ok=True)
     with open(MASTER, "w", encoding="utf-8-sig", newline="") as f:
@@ -283,6 +329,7 @@ def main():
 
     lines += country_check(shop_markets, platform_list, S, warnings)
     lines += shipping_section(ship, rows, S, platform_list, warnings)
+    lines += checkout_check(rows, S, platform_list, warnings, "--data-file" in sys.argv)
 
     lines += ["", "## Ostrzeżenia", ""]
     lines += [f"- {w}" for w in dict.fromkeys(warnings)] or ["Brak – wszystko w porządku."]

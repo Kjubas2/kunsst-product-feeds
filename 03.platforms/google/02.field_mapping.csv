@@ -5,6 +5,7 @@ title,{title},"Nazwa mebla + gatunek, kolor, rozmiar",yes
 description,{description},Opis ze Shopify w języku feedu,yes
 link,{product_url}&utm_source=google&utm_medium=organic&utm_campaign=shopping_free_{feed_id},Strona wariantu + kody śledzenia bezpłatnych wyników,yes
 ads_redirect,{product_url},Ten sam link bez kodów – dla Google Ads,no
+checkout_link_template,{checkout_url},"Link do koszyka z wariantem – przycisk „Kup” w Google (telefony i tablety). Bez kodów śledzenia. W GMC pole wzoru na poziomie konta musi być puste",no
 image_link,{image_link},Zdjęcie w gatunku i kolorze wariantu,yes
 additional_image_link,{additional_image_links},Pozostałe zdjęcia,no (min. 3 zalecane)
 availability,{availability},Zapis zamieniany wg 03.platform_rules (available → in_stock),yes

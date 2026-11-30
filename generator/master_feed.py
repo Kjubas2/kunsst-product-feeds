@@ -20,7 +20,7 @@ DIMENSIONS_SECTION = {"en": "Dimensions", "de": "Abmessungen", "pl": "Wymiary", 
 WEIGHT_UNITS = {"KILOGRAMS": "kg", "GRAMS": "g", "POUNDS": "lb", "OUNCES": "oz"}
 
 COLUMNS = (["market", "offer_id", "product_id", "variant_id", "sku", "product_name", "variant_features", "title",
-            "description", "product_url", "image_link", "additional_image_links", "availability", "price",
+            "description", "product_url", "checkout_url", "image_link", "additional_image_links", "availability", "price",
             "sale_price", "currency", "brand", "color", "material", "size", "wood_species", "finish",
             "product_line", "category", "priority", "google_product_category", "product_type"]
            + [f"highlight_{i}" for i in range(1, HIGHLIGHTS + 1)]
@@ -381,6 +381,9 @@ def build(products, option_tr, S, warnings, ship=None):
                     "title": title,
                     "description": description,
                     "product_url": f"{domain}{path}/products/{handle}?variant={vid}&currency={currency}&country={country}",
+                    # Link do koszyka (Google: checkout_link_template). Bez kraju i waluty – Shopify ustala je sam,
+                    # bez kodów śledzenia – tak zaleca Google.
+                    "checkout_url": f"{domain}{path}/cart/{vid}:1",
                     "image_link": image,
                     "additional_image_links": ",".join(extra),
                     "availability": "available" if v["availableForSale"] else "not_available",

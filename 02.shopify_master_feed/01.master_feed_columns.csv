@@ -9,6 +9,7 @@ variant_features,Cechy wariantu w kolejności z 04.variant_options,Shopify (tłu
 title,Pełny tytuł: product_name + separator + variant_features,Wyliczane,"Małe biurko z litego drewna z szufladą – lity jesion, kolor czarny, 140 cm"
 description,Opis produktu bez formatowania (tylko w wierszach in_feeds = YES – inaczej plik byłby za duży),Shopify (tłumaczenie),"Wykwintne, ręcznie wykonane biurko…"
 product_url,"Strona wariantu w języku i walucie rynku, bez kodów śledzenia",shop_domain + language_path + adres produktu + wariant + waluta + kraj (currency= i country= wymuszają właściwy rynek, niezależnie skąd wchodzi Google),https://kunsst.com/pl/products/male-biurko-debowe-z-szuflada?variant=56658904908118&currency=PLN&country=PL
+checkout_url,"Link, który od razu dodaje wariant do koszyka – dla przycisku „Kup” w Google. Bez kraju, waluty i kodów śledzenia (kraj i walutę Shopify ustala sam)",shop_domain + language_path + /cart/ + numer wariantu + :1,https://kunsst.com/pl/cart/56658904908118:1
 image_link,Zdjęcie pasujące do gatunku i koloru wariantu,Shopify (zasada zdjęć),https://cdn.shopify.com/…/Matte_black_ash_writing_desk-2.webp
 additional_image_links,"Pozostałe zdjęcia bez zdjęć innych kolorów, po przecinku (tylko w wierszach in_feeds = YES)",Shopify,"https://cdn.shopify.com/…, …"
 availability,available / not_available (zapis dla platformy w jej zasadach),Shopify,available
