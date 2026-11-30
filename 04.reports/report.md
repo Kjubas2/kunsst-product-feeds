@@ -1,4 +1,4 @@
-# Raport z ostatniego uruchomienia: 2026-11-30 14:31
+# Raport z ostatniego uruchomienia: 2026-11-30 18:59
 
 Pobrano ze Shopify: **10 produktów, 520 wariantów**. Shopify Master Feed: **13000 wierszy** (25 rynków), z czego w feedach: **5600**.
 
@@ -203,6 +203,16 @@ Darmowa dostawa dla wszystkich ofert: **AT, CZ, DE, PL**. Darmowa tylko dla tań
 
 Lista krajów „Free delivery” na stronie produktu (Dostosuj motyw → Ustawienia motywu → KUB – Free delivery) powinna zawierać dokładnie kraje z pierwszej listy.
 
+
+## Linki do koszyka (przycisk „Kup” w Google)
+
+Każda oferta ma link `checkout_link_template`, który dodaje wariant do koszyka. Sprawdzany jest jeden przykładowy link dla każdej wersji językowej. W GMC (Informacje o firmie → Płatność) pole wzoru na poziomie konta musi być puste – Google pozwala tylko na jedną metodę.
+
+| Wersja językowa | Przykładowy link | Wynik |
+|---|---|---|
+| / | https://kunsst.com/cart/56634381697366:1 | ✅ działa (302) |
+| /de | https://kunsst.com/de/cart/56634381697366:1 | ✅ działa (302) |
+| /pl | https://kunsst.com/pl/cart/56634381697366:1 | ✅ działa (302) |
 
 ## Ostrzeżenia
 
