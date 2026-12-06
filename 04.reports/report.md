@@ -1,4 +1,4 @@
-# Raport z ostatniego uruchomienia: 2026-12-06 08:21
+# Raport z ostatniego uruchomienia: 2026-12-06 14:08
 
 Pobrano ze Shopify: **10 produktów, 548 wariantów**. Shopify Master Feed: **13700 wierszy** (25 rynków), z czego w feedach: **7650**.
 
