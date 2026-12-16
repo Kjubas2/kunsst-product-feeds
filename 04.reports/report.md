@@ -1,4 +1,4 @@
-# Raport z ostatniego uruchomienia: 2026-12-15 11:03
+# Raport z ostatniego uruchomienia: 2026-12-16 06:56
 
 Pobrano ze Shopify: **10 produktów, 548 wariantów**. Shopify Master Feed: **13700 wierszy** (25 rynków), z czego w feedach: **12900**.
 
@@ -6,31 +6,31 @@ Pobrano ze Shopify: **10 produktów, 548 wariantów**. Shopify Master Feed: **13
 
 | Platforma | Feed | Rynek | Ofert | Poprzednio | Wynik |
 |---|---|---|---|---|---|
-| google | PL_PL_PLN | PL_PL_PLN | 516 | 306 | ✅ zapisano |
-| google | DE_DE_EUR | DE_DE_EUR | 516 | 306 | ✅ zapisano |
-| google | DE_EN_EUR | DE_EN_EUR | 516 | 306 | ✅ zapisano |
-| google | AT_DE_EUR | AT_DE_EUR | 516 | 306 | ✅ zapisano |
-| google | LU_DE_EUR | LU_DE_EUR | 516 | 306 | ✅ zapisano |
-| google | CH_DE_CHF | CH_DE_CHF | 516 | 306 | ✅ zapisano |
-| google | LI_DE_CHF | LI_DE_CHF | 516 | 306 | ✅ zapisano |
-| google | NL_EN_EUR | NL_EN_EUR | 516 | 306 | ✅ zapisano |
-| google | BE_EN_EUR | BE_EN_EUR | 516 | 306 | ✅ zapisano |
-| google | ES_EN_EUR | ES_EN_EUR | 516 | 306 | ✅ zapisano |
-| google | FI_EN_EUR | FI_EN_EUR | 516 | 306 | ✅ zapisano |
-| google | FR_EN_EUR | FR_EN_EUR | 516 | 306 | ✅ zapisano |
-| google | GR_EN_EUR | GR_EN_EUR | 516 | 306 | ✅ zapisano |
-| google | IE_EN_EUR | IE_EN_EUR | 516 | 306 | ✅ zapisano |
-| google | IT_EN_EUR | IT_EN_EUR | 516 | 306 | ✅ zapisano |
-| google | PT_EN_EUR | PT_EN_EUR | 516 | 306 | ✅ zapisano |
-| google | SK_EN_EUR | SK_EN_EUR | 516 | 306 | ✅ zapisano |
-| google | CZ_EN_CZK | CZ_EN_CZK | 516 | 306 | ✅ zapisano |
-| google | SE_EN_SEK | SE_EN_SEK | 516 | 306 | ✅ zapisano |
-| google | DK_EN_DKK | DK_EN_DKK | 516 | 306 | ✅ zapisano |
-| google | HU_EN_HUF | HU_EN_HUF | 516 | 306 | ✅ zapisano |
-| google | NO_EN_EUR | NO_EN_EUR | 516 | 306 | ✅ zapisano |
-| google | GB_EN_GBP | GB_EN_GBP | 516 | 306 | ✅ zapisano |
-| google | US_EN_USD | US_EN_USD | 516 | 306 | ✅ zapisano |
-| google | CA_EN_CAD | CA_EN_CAD | 516 | 306 | ✅ zapisano |
+| google | PL_PL_PLN | PL_PL_PLN | 516 | 516 | ✅ zapisano |
+| google | DE_DE_EUR | DE_DE_EUR | 516 | 516 | ✅ zapisano |
+| google | DE_EN_EUR | DE_EN_EUR | 516 | 516 | ✅ zapisano |
+| google | AT_DE_EUR | AT_DE_EUR | 516 | 516 | ✅ zapisano |
+| google | LU_DE_EUR | LU_DE_EUR | 516 | 516 | ✅ zapisano |
+| google | CH_DE_CHF | CH_DE_CHF | 516 | 516 | ✅ zapisano |
+| google | LI_DE_CHF | LI_DE_CHF | 516 | 516 | ✅ zapisano |
+| google | NL_EN_EUR | NL_EN_EUR | 516 | 516 | ✅ zapisano |
+| google | BE_EN_EUR | BE_EN_EUR | 516 | 516 | ✅ zapisano |
+| google | ES_EN_EUR | ES_EN_EUR | 516 | 516 | ✅ zapisano |
+| google | FI_EN_EUR | FI_EN_EUR | 516 | 516 | ✅ zapisano |
+| google | FR_EN_EUR | FR_EN_EUR | 516 | 516 | ✅ zapisano |
+| google | GR_EN_EUR | GR_EN_EUR | 516 | 516 | ✅ zapisano |
+| google | IE_EN_EUR | IE_EN_EUR | 516 | 516 | ✅ zapisano |
+| google | IT_EN_EUR | IT_EN_EUR | 516 | 516 | ✅ zapisano |
+| google | PT_EN_EUR | PT_EN_EUR | 516 | 516 | ✅ zapisano |
+| google | SK_EN_EUR | SK_EN_EUR | 516 | 516 | ✅ zapisano |
+| google | CZ_EN_CZK | CZ_EN_CZK | 516 | 516 | ✅ zapisano |
+| google | SE_EN_SEK | SE_EN_SEK | 516 | 516 | ✅ zapisano |
+| google | DK_EN_DKK | DK_EN_DKK | 516 | 516 | ✅ zapisano |
+| google | HU_EN_HUF | HU_EN_HUF | 516 | 516 | ✅ zapisano |
+| google | NO_EN_EUR | NO_EN_EUR | 516 | 516 | ✅ zapisano |
+| google | GB_EN_GBP | GB_EN_GBP | 516 | 516 | ✅ zapisano |
+| google | US_EN_USD | US_EN_USD | 516 | 516 | ✅ zapisano |
+| google | CA_EN_CAD | CA_EN_CAD | 516 | 516 | ✅ zapisano |
 | google | PL_TEST | PL_PL_PLN | – | – | wyłączony (enabled = NO) – plik nie jest tworzony |
 | google | FR_FR_EUR | FR_FR_EUR | – | – | wyłączony (enabled = NO) – plik nie jest tworzony |
 
