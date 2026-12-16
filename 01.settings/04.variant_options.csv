@@ -4,7 +4,7 @@ Body material,material,1,,,,YES,wood_species,Korpus szafki JD-007: fornir lub li
 Color,color,2,kolor ,,,YES,finish,Paleta kolorów
 Body Color,color,2,kolor ,,,YES,finish,Stare szafki
 Length,size,3,,,,NO,,Długość biurka i szafki
-Configuration,size,3,,,,NO,,Konfiguracja stolika audio
+Configuration,size,3,,,,YES,,"Konfiguracja stolika audio – każda konfiguracja ma własne zdjęcia (od 14.12), więc dodatkowe zdjęcia oferty nie pokazują innej konfiguracji"
 Doors,other,4,,,,YES,,Drzwi szafek – inne zdjęcie dla każdej wersji
 Door color,other,4,,,,YES,,Stare szafki
 Front color,other,4,,,,YES,,Stare szafki
