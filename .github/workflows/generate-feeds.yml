@@ -1,5 +1,5 @@
 # Automatyczne generowanie feedów.
-# GitHub uruchamia to sam co 6 godzin, po każdej zmianie ustawień, a także na żądanie:
+# GitHub uruchamia to sam co 6 godzin i dodatkowo wieczorem przed pobraniem przez GMC, po każdej zmianie ustawień, a także na żądanie:
 # zakładka "Actions" → "Generate feeds" → przycisk "Run workflow".
 # Gdy coś pójdzie nie tak, GitHub wyśle e-mail na adres konta.
 
@@ -8,6 +8,7 @@ name: Generate feeds
 on:
   schedule:
     - cron: "17 */6 * * *"   # co 6 godzin wg UTC (00:17, 06:17, 12:17, 18:17) = 01:17, 07:17, 13:17, 19:17 w Polsce zimą, latem godzinę później
+    - cron: "41 20 * * *"    # dodatkowo codziennie 20:41 UTC = 21:41 zimą / 22:41 latem – świeży plik przed pobraniem przez GMC o 0:00 (GitHub bywa, że pomija zaplanowane uruchomienia)
   workflow_dispatch: {}       # przycisk "Run workflow"
   push:
     paths:
