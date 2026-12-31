@@ -1,4 +1,4 @@
-# Raport z ostatniego uruchomienia: 2026-12-31 07:14
+# Raport z ostatniego uruchomienia: 2026-12-31 15:30
 
 Pobrano ze Shopify: **10 produktów, 548 wariantów**. Shopify Master Feed: **13700 wierszy** (25 rynków), z czego w feedach: **12900**.
 
@@ -118,7 +118,7 @@ Koszt: Shopify → Ustawienia → Wysyłka i dostawa (najtańsza stawka dla jedn
 | HU_EN_HUF | HU | 25400 HUF | – | 1–3, 5–9, 12–19, 12–26, 20–30 | 2–5 | – |
 | NO_EN_EUR | NO | 180 EUR | – | 1–3, 5–9, 12–19, 12–26, 20–30 | 5–9 | – |
 | GB_EN_GBP | GB | 160 GBP | – | 1–3, 5–9, 12–19, 12–26, 20–30 | 5–9 | – |
-| US_EN_USD | US | 0 USD, 240 USD | 377 z 516 | 1–3, 5–9, 12–19, 12–26, 20–30 | 7–14 | – |
+| US_EN_USD | US | 0 USD, 240 USD | 378 z 516 | 1–3, 5–9, 12–19, 12–26, 20–30 | 7–14 | – |
 | CA_EN_CAD | CA | 330 CAD | – | 1–3, 5–9, 12–19, 12–26, 20–30 | 8–15 | – |
 
 Darmowa dostawa dla wszystkich ofert: **AT, CZ, DE, PL**. Darmowa tylko dla tańszych produktów (progi): **FR, IT, US**.
